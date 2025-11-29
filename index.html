@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Espoir Kipanza Benoit</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <div id="header">
+      <div id="container">
+        <nav>
+          <h1 class="logo"><span>B</span>anza</h1>
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portofolio">Portofolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="bi bi-x" onclick="closemenu()"></i>
+          </ul>
+          <i class="bi bi-justify" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+          <p>Back-end Developper</p>
+          <h1>Salut, Je Suis <span>Banza</span><br />Benoit De La RDCongo</h1>
+        </div>
+      </div>
+    </div>
+
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/Screenshot_20250511-134644~2.png" alt="" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              Je suis un passionné du numérique et des lettres, actuellement
+              étudiant en 2ᵉ année de baccalauréat en Génie et Gestion des
+              Télécommunications avec une spécialisation en sécurité et systèmes
+              réseaux à l’université ESPOIR D’AFRIQUE. Développeur web back-end
+              expérimenté avec PHP, Laravel, MySQL et JavaScript, je me consacre
+              aussi à l’écriture. Je prépare la création d’une entreprise
+              technologique et éducative (CampusConnect), avec une vision
+              présidentielle axée sur le développement humain et technologique
+              en RDC.
+            </p>
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+              <p class="tab-links" onclick="opentab('langues')">Langues</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span> Langages</span><br />PHP, JavaScript, HTML, CSS, Python
+                  (débutant)
+                </li>
+                <li>
+                  <span>Web Development & App Development</span><br />Web app
+                  Development & Building Android/iOS apps
+                </li>
+                <li>
+                  <span>Frameworks</span><br />Laravel, React.js, React Native
+                </li>
+                <li><span> Base de données</span><br />MySQL</li>
+                <li>
+                  <span>Outils</span><br />Git, XAMPP, VS Code, Cisco Packet
+                  Tracer
+                </li>
+                <li>
+                  <span>Autres</span><br />Tailwind CSS, API REST, Expo (React
+                  Native)
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li>
+                  <span>2025 - aujourd’hui</span><br />
+                  Formateur en JavaScript – préparation des étudiants à React
+                  Native.
+                </li>
+                <li>
+                  <span>2021 - 2024</span><br />Team lead at Tech Solutions LTD.
+                </li>
+                <li>
+                  <span>2023 - aujourd’hui</span><br />Coach d’équipe sportive –
+                  stratégie de jeu 4-2-3-1, leadership et esprit d’équipe.
+                </li>
+                <li>
+                  <span>2022 - 2023</span><br />
+                  Président du club de jeunes intellectuels ▪ du 05/09/2022 au
+                  04/09/2023 ACTION KUSAIDIA ▪ UVIRA/RDC.
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li>
+                  <span>2024</span><br />UI/UX Design Training at UEA Fongolab.
+                </li>
+                <li>
+                  <span> Université ESPOIR D’AFRIQUE</span><br />Baccalauréat en
+                  Génie et Gestion des Télécommunications Spécialisation :
+                  Sécurité et Systèmes Réseaux 2024 – 2027 (en cours).
+                </li>
+                <li>
+                  <span>Institut Action Kusaidiya, Sud-Kivu, RDC</span
+                  ><br />Diplôme d’État en Sciences – Lauréat avec 84 % EXETAT
+                  2023.
+                </li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="langues">
+              <ul>
+                <li><span>Courant</span><br />Français (courant).</li>
+                <li>
+                  <span>Langue Maternelle</span><br />Swahili (langue
+                  maternelle).
+                </li>
+                <li>
+                  <span>Fonctionnel</span><br />
+                  Anglais (fonctionnel).
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+          <div>
+            <i class="bi bi-code"></i>
+            <h2>Web Design</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente
+              dolorum itaque vero accusamus ipsum? Cupiditate, nulla doloremque
+              nam aliquid, repudiandae obcaecati repellendus impedit at cumque
+              laudantium maxime? Quidem, consectetur vitae.
+            </p>
+            <a href="#">learn more</a>
+          </div>
+          <div>
+            <i class="bi bi-crop"></i>
+            <h2>UI/UX Design</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente
+              dolorum itaque vero accusamus ipsum? Cupiditate, nulla doloremque
+              nam aliquid, repudiandae obcaecati repellendus impedit at cumque
+              laudantium maxime? Quidem, consectetur vitae.
+            </p>
+            <a href="#">learn more</a>
+          </div>
+          <div>
+            <i class="bi bi-app-indicator"></i>
+            <h2>App Design</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sapiente
+              dolorum itaque vero accusamus ipsum? Cupiditate, nulla doloremque
+              nam aliquid, repudiandae obcaecati repellendus impedit at cumque
+              laudantium maxime? Quidem, consectetur vitae.
+            </p>
+            <a href="#">learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="portofolio">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/pexels-karolina-grabowska-6328939.jpg" alt="" />
+            <div class="layer">
+              <h3>Système de location de maisons (2025)</h3>
+              <p>
+                Plateforme web avec recherche intelligente de logements en
+                milieu urbain/rural. Technologies : React.js, Laravel, API REST.
+              </p>
+              <a href="#"><i class="bi bi-link"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/pexels-shkrabaanthony-7163361.jpg" alt="" />
+            <div class="layer">
+              <h3>CampusConnect (2025 - en cours)</h3>
+              <p>
+                Plateforme éducative en ligne développée avec Laravel et
+                React.js, dédiée aux étudiants africains pour l’accès à des
+                ressources de qualité.
+              </p>
+              <a href="#"><i class="bi bi-link"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/pexels-karolina-grabowska-7876672.jpg" alt="" />
+            <div class="layer">
+              <h3>XNO App</h3>
+              <p>
+                Application sociale en cours de développement visant à
+                concurrencer Meta et TikTok à long terme. Stack : Laravel
+                (backend), React.js et React Native (frontend).
+              </p>
+              <a href="#"><i class="bi bi-link"></i></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+      </div>
+    </div>
+
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="bi bi-send-fill"></i>espoirbenoit355@gmail.com</p>
+            <p><i class="bi bi-telephone-fill"></i>+243894812412</p>
+            <div class="social-icons">
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+            <a href="images/CV-Banza-benoit.pdf" download class="btn btn2"
+              >Download CV</a
+            >
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="your name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="your email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="your message"
+              ></textarea>
+              <button type="submit" class="btn btn2">submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>
+        Copyright &copy; Banza. Made with <i class="bi bi-heart-fill"></i> by
+        Campusconnect LLC
+      </p>
+    </div>
+
+    <script>
+      let tablinks = document.getElementsByClassName("tab-links");
+      let tabcontents = document.getElementsByClassName("tab-contents");
+
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemenu.style.right = "0";
+      }
+      function closemenu() {
+        sidemenu.style.right = "-250px";
+      }
+    </script>
+
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbw65irk48FZX3E0XVp1n1j2vW1KOc62Y9z1PSSaO7W7H6HynCPAN6NaJVWQe1VYqgFp/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "message sent succefully";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
