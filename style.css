@@ -14,7 +14,7 @@ body{
 #header{
     width: 100%;
     height: 100vh;
-    background-image: url(images/pexels-pixabay-90764.jpg);
+    background-image: url(images/bg.jpg);
     background-size: cover;
     /* background-position: center; */
     background-repeat: no-repeat;
@@ -89,7 +89,7 @@ nav ul li a:hover::after{
 .about-col-1 img{
     width: 100%;
     border-radius: 15px;
-    height: 500px;
+    height: 560px;
 }
 .about-col-2{
     flex-basis: 60%;
@@ -101,7 +101,7 @@ nav ul li a:hover::after{
 }
 .tab-titles{
     display: flex;
-    margin: 20px 0 40px;
+    margin: 20px 0 20px;
 }
 .tab-links{
     margin-right: 50px;
@@ -183,7 +183,7 @@ nav ul li a:hover::after{
 }
 .work-list{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     grid-gap: 40px;
     margin-top: 50px;
 }
@@ -392,4 +392,16 @@ nav .bi{
     color: #61b752;
     margin-top: -40px;
     display: block;
+}
+
+@media only screen and (max-width: 1024px) {
+    #header{
+        background-position: center;
+    }
+    .header-text{
+        margin-top: 50%;
+        font-size: 20px;
+        margin-left: 40%;
+    }
+    
 }
